@@ -565,7 +565,7 @@ export default function CollegeRankingPage() {
   });
 
   const ITEMS_PER_PAGE = 10;
-  const totalPages = Math.ceil(sorted.length / ITEMS_PER_PAGE);
+  // const totalPages = Math.ceil(sorted.length / ITEMS_PER_PAGE);
   const paginated = sorted.slice((currentPage - 1) * ITEMS_PER_PAGE, currentPage * ITEMS_PER_PAGE);
 
   function toggleCompare(rank) {
