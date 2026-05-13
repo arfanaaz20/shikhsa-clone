@@ -1,0 +1,163 @@
+.footer {
+  background: #1f2937;
+  color: white;
+  padding-top: 50px;
+
+  /* YEH CHANGE KRO */
+   margin-top: 260px;
+}
+
+.footer-container {
+  width: 90%;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+
+  padding-bottom: 40px;
+}
+
+.footer-column h3 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.footer-column a {
+  display: block;
+  color: #d1d5db;
+  text-decoration: none;
+  margin-bottom: 14px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.footer-column a:hover {
+  color: #f58220;
+  padding-left: 4px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  text-align: center;
+  padding: 18px 10px;
+  font-size: 14px;
+  color: #d1d5db;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-column h3 {
+    font-size: 18px;
+  }
+
+  .footer-column a {
+    font-size: 14px;
+  }
+}
+/* =========================
+   FOOTER RESPONSIVE
+========================= */
+
+.footer{
+  width: 100%;
+  background: #072b35;
+  color: white;
+}
+
+.footer-container{
+  max-width: 1200px;
+
+  margin: auto;
+
+  padding: 50px 30px;
+
+  display: grid;
+
+  grid-template-columns: repeat(4,1fr);
+
+  gap: 40px;
+}
+
+.footer-column h3{
+  font-size: 18px;
+
+  margin-bottom: 18px;
+
+  color: #ffffff;
+}
+
+.footer-column a{
+  display: block;
+
+  color: rgba(255,255,255,0.78);
+
+  text-decoration: none;
+
+  margin-bottom: 12px;
+
+  font-size: 14px;
+
+  transition: .2s;
+}
+
+.footer-column a:hover{
+  color: #f58220;
+  padding-left: 4px;
+}
+
+.footer-bottom{
+  border-top: 1px solid rgba(255,255,255,0.1);
+
+  text-align: center;
+
+  padding: 18px;
+
+  font-size: 14px;
+
+  color: rgba(255,255,255,0.7);
+}
+
+/* TABLET */
+
+@media(max-width:900px){
+
+  .footer-container{
+    grid-template-columns: repeat(2,1fr);
+
+    gap: 30px;
+  }
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+  .footer-container{
+    grid-template-columns: 1fr;
+
+    padding: 40px 22px;
+
+    gap: 26px;
+  }
+
+  .footer-column h3{
+    font-size: 17px;
+  }
+
+  .footer-column a{
+    font-size: 13px;
+  }
+
+  .footer-bottom{
+    font-size: 13px;
+
+    padding: 16px;
+  }
+}

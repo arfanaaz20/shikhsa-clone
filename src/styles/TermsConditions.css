@@ -1,0 +1,310 @@
+/* TermsConditions.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.terms-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #f5f7fb;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* ── HERO ────────────────────────────────────────────────── */
+
+.terms-hero {
+  background: linear-gradient(
+    135deg,
+    #111827 0%,
+    #1a3a4a 40%,
+    #0f766e 100%
+  );
+  color: white;
+  text-align: center;
+  padding: 90px 20px 75px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* decorative circles */
+.terms-hero::before {
+  content: "";
+  position: absolute;
+  top: -70px;
+  right: -70px;
+  width: 280px;
+  height: 280px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 50%;
+}
+
+.terms-hero::after {
+  content: "";
+  position: absolute;
+  bottom: -90px;
+  left: -50px;
+  width: 240px;
+  height: 240px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 50%;
+}
+
+.terms-hero-badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.12);
+  color: #99f6e4;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  padding: 6px 20px;
+  border-radius: 30px;
+  margin-bottom: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.terms-hero h1 {
+  font-size: 55px;
+  font-weight: 800;
+  margin-bottom: 18px;
+  line-height: 1.15;
+}
+
+.terms-hero p {
+  font-size: 18px;
+  max-width: 760px;
+  margin: 0 auto;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.terms-hero p strong {
+  color: #ffffff;
+}
+
+/* ── CONTENT CONTAINER ───────────────────────────────────── */
+
+.terms-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 8%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* ── CARDS ───────────────────────────────────────────────── */
+
+.terms-card {
+  background: white;
+  padding: 38px 40px 35px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* left accent strip */
+.terms-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 5px;
+  height: 100%;
+  background: linear-gradient(180deg, #111827, #0f766e);
+  border-radius: 20px 0 0 20px;
+}
+
+.terms-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+/* large faded section number */
+.terms-card-num {
+  font-size: 52px;
+  font-weight: 900;
+  color: #f1f5f9;
+  line-height: 1;
+  margin-bottom: 6px;
+  letter-spacing: -2px;
+  user-select: none;
+}
+
+.terms-card h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0f766e;
+  margin-bottom: 16px;
+}
+
+.terms-card p {
+  font-size: 17px;
+  color: #4b5563;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+.terms-card p:last-child {
+  margin-bottom: 0;
+}
+
+/* ── LIST ────────────────────────────────────────────────── */
+
+.terms-list {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.terms-list li {
+  font-size: 17px;
+  color: #4b5563;
+  line-height: 1.75;
+  padding-left: 24px;
+  position: relative;
+}
+
+.terms-list li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: #0f766e;
+  font-weight: 700;
+}
+
+.terms-list li strong {
+  color: #111827;
+}
+
+/* ── INFO / HIGHLIGHT BOX ────────────────────────────────── */
+
+.terms-info-box {
+  background: #f0fdf4;
+  border-left: 4px solid #0f766e;
+  border-radius: 0 12px 12px 0;
+  padding: 16px 20px;
+  font-size: 15px;
+  color: #065f46;
+  line-height: 1.7;
+  margin-top: 16px;
+}
+
+.terms-info-box strong {
+  color: #0f766e;
+}
+
+/* ── LINK ────────────────────────────────────────────────── */
+
+.terms-link {
+  color: #0f766e;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.terms-link:hover {
+  text-decoration: underline;
+  color: #134e4a;
+}
+
+/* ── CONTACT CARD ────────────────────────────────────────── */
+
+.terms-contact-card {
+  border: 2px solid #0f766e;
+}
+
+.terms-contact-card::before {
+  display: none;
+}
+
+.terms-contact-box {
+  margin-top: 20px;
+  background: #f0fdf4;
+  border-radius: 14px;
+  padding: 22px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.terms-contact-box p {
+  font-size: 16px;
+  color: #374151;
+  line-height: 1.6;
+  margin: 0 !important;
+}
+
+/* ── RESPONSIVE ──────────────────────────────────────────── */
+
+@media (max-width: 768px) {
+
+  .terms-hero {
+    padding: 70px 20px 60px;
+  }
+
+  .terms-hero h1 {
+    font-size: 38px;
+  }
+
+  .terms-hero p {
+    font-size: 15px;
+  }
+
+  .terms-container {
+    padding: 50px 5%;
+  }
+
+  .terms-card {
+    padding: 26px 22px;
+  }
+
+  .terms-card-num {
+    font-size: 38px;
+  }
+
+  .terms-card h2 {
+    font-size: 22px;
+  }
+
+  .terms-card p,
+  .terms-list li {
+    font-size: 15px;
+  }
+
+  .terms-contact-box {
+    padding: 16px 18px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .terms-hero h1 {
+    font-size: 30px;
+  }
+
+  .terms-hero-badge {
+    font-size: 11px;
+  }
+
+  .terms-card {
+    padding: 20px 16px;
+  }
+
+  .terms-card-num {
+    font-size: 30px;
+  }
+
+  .terms-card h2 {
+    font-size: 19px;
+  }
+
+}
